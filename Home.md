@@ -1,6 +1,8 @@
+# State
+# Actions
 **No-op Action**:
 
-"N* o operation" if the agent has no valid action to choose from or decides to wait.
+"No operation" if the agent has no valid action to choose from or decides to wait.
 
 **Movement Action**:
 * in discrete 2-dimensional space: vector `[x, y]` where `x,y in {+1, -1,  0}` to build movement actions into North, South, West and East
