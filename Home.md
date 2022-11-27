@@ -9,9 +9,9 @@
 * in continuous 2-dimensional space: TBA
 * in continuous 3-dimensional space: TBA
 
-**Action Value Tensor:**
+**Action Value Tensor and Action Indices:**
 
-Contains all actions -> No-Op, Movement, Targeting
+Contains all actions(No-Op, Movement, Targeting) in a single tensor. Each row represents a action for a given action index. Assuming an agent chose index `0` as his action (no-op) the value will be `[0,0,0]`. Since there will be no movement in x or y-axis and no unit id is provided as target.
 
 Action Index to Environment Action:
 
