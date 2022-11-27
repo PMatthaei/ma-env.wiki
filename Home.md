@@ -1,6 +1,18 @@
-Action Value Tensor: Contains all actions -> No-Op, Movement, Targeting
+**No-op Action**:
+
+"N* o operation" if the agent has no valid action to choose from or decides to wait.
+
+**Movement Action**:
+* in discrete 2-dimensional space: vector `[x, y]` where `x,y in {+1, -1,  0}` to build movement actions into North, South, West and East
+* in continuous 2-dimensional space: TBA
+* in continuous 3-dimensional space: TBA
+
+**Action Value Tensor:**
+
+Contains all actions -> No-Op, Movement, Targeting
 
 Action Index to Environment Action:
+
 Select Action Value from Action Value Tensor via Action Indices Tensor
 
 Position Update:
